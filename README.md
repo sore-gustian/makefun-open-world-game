@@ -29,3 +29,5 @@ SPACE sword, Q potion, M map, ENTER to start.
 
 copies `game/` and `screenshots/` to the output and writes `dossier.json`
 with the vendored make.fun library. MIT licensed; see LICENSE.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
